@@ -1,0 +1,202 @@
+.report-container {
+  width: 100%;
+  min-height: 100%;
+
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.report-card {
+  width: 900px;
+  max-width: 100%;
+
+  background: #2f2f2f;
+  border-radius: 20px;
+  padding: 40px 48px;
+  position: relative;
+  align-self: flex-start;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #bcbcbc;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  padding: 0;
+}
+
+.back-link:hover {
+  color: white;
+}
+
+.report-card h1 {
+  color: white;
+  margin-bottom: 6px;
+  font-size: 34px;
+}
+
+.report-card .subtitle {
+  color: #bcbcbc;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+/* Desktop two-column layout — fields side by side instead of stacked */
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.form-col label {
+  display: block;
+  color: #d4d4d4;
+  margin-bottom: 10px;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.form-col label:first-child {
+  margin-top: 0;
+}
+
+.form-col select,
+.form-col input[type='text'],
+.form-col textarea {
+  width: 100%;
+  padding: 14px;
+  background: #3a3a3a;
+  border: 1px solid #555;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-col select {
+  cursor: pointer;
+}
+
+.form-col textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+.form-col input::placeholder,
+.form-col textarea::placeholder {
+  color: #a5a5a5;
+}
+
+.location-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: #3a3a3a;
+  border: 1px solid #555;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.location-row:hover {
+  background: #444;
+}
+
+.location-icon {
+  font-size: 16px;
+}
+
+.location-text {
+  color: #d6d6d6;
+  font-size: 15px;
+}
+
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px 16px;
+  border: 1px dashed #666;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dropzone:hover {
+  background: #3a3a3a;
+}
+
+.dropzone-icon {
+  font-size: 20px;
+  color: #bcbcbc;
+}
+
+.dropzone-text {
+  color: #a5a5a5;
+  font-size: 14px;
+}
+
+.privacy-note {
+  margin-top: 16px;
+  margin-bottom: 20px;
+  padding: 14px;
+  background: #232323;
+  border-radius: 10px;
+  color: #9b9b9b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Confirmation screen after submit */
+.confirm-card {
+  width: 560px;
+  text-align: center;
+}
+
+.confirm-card h1 {
+  font-size: 30px;
+}
+
+.ref-box {
+  background: #232323;
+  border-radius: 14px;
+  padding: 28px;
+  margin: 30px 0;
+}
+
+.ref-label {
+  color: #9b9b9b;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.ref-code {
+  color: #4a9eff;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.ref-hint {
+  color: #8a8a8a;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .report-card {
+    padding: 30px 24px;
+  }
+
+  .report-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
